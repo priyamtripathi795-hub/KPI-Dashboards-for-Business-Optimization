@@ -27,9 +27,6 @@ This page presents the demand and supply KPIs:
 -   **Average Availability per Day:** 2.87
 -   **Total Supply Shortage:** 579
 
-*The KPI values above are transcribed from the dashboard screenshots.
-Their units and calculations should be interpreted according to the
-original Power BI report and dataset.*
 
 ## Tools and Technologies
 
@@ -43,12 +40,15 @@ original Power BI report and dataset.*
 -   Presented demand and availability through operational KPIs.
 -   Organized DAX measures in a dedicated Measures table.
 -   Used a consistent dark visual theme across both dashboard pages.
+## Key Business Insight
+-   Demand vs Availability: Average daily demand(3.40) exceeds average availability(2.87), a difference of 0.53 per day.
+-   Supply Shortage: The dashboard reports a total shortage of 579.
+-   Profitability: Displayed total loss(97k) is higher than total profit(22k).
+-   Daily Loss: Average daily loss is 88.84
 
 ## Repository Contents
-
--   Power BI dashboard file (`.pbix`)
--   Project documentation (`README.md`)
--   Dashboard screenshots (if included)
+-   Project documentation 
+-   Dashboard screenshots 
 
 ## Purpose
 
