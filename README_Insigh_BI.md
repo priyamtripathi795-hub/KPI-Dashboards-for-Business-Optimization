@@ -20,7 +20,7 @@ can present important business metrics in a clear and accessible format.
 
 ## Dashboard Pages
 
-### Page 1 -- Demand and Availability
+### kpi 2 -- Demand and Availability
 
 The first page presents these KPI cards:
 
@@ -30,7 +30,7 @@ The first page presents these KPI cards:
   Average Availability per Day                2.87
   Total Supply Shortage                        579
 
-### Page 2 -- Profit and Loss
+### kpi-1 -- Profit and Loss
 
 The second page presents these KPI cards:
 
@@ -39,10 +39,6 @@ The second page presents these KPI cards:
   Total Profit                       22K
   Total Loss                         97K
   Average Daily Loss               88.84
-
-*Values are transcribed from the dashboard screenshots. Confirm their
-units, formatting, and calculations against the Power BI file before
-publishing.*
 
 ## Tools and Technologies
 
@@ -57,37 +53,16 @@ publishing.*
 -   Created a dedicated Measures table to keep measures organized.
 -   Applied a consistent visual theme across both pages.
 
-## Repository Contents
 
-Suggested repository structure:
 
-``` text
-insigh-bi-kpi-dashboard/
-├── README.md
-├── Dashboard/
-│   └── Insigh_BI_Dashboard.pbix
-└── Screenshots/
-    ├── page-1-demand-availability.png
-    └── page-2-profit-loss.png
-```
 
-Add the `.pbix` file and dashboard screenshots to the folders above
-before publishing. Only include the dataset if you have permission to
-share it.
+### kpi-1 -- Profit and Loss
 
-## Dashboard Preview
+![Page 1 -- Profit and Loss](Screenshots/page-2-profit-loss.png)
 
-Add your screenshots to the `Screenshots` folder using the filenames
-below. GitHub will then display them here.
-
-### Page 1 -- Demand and Availability
-
-![Page 1 -- Demand and
-Availability](Screenshots/page-1-demand-availability.png)
-
-### Page 2 -- Profit and Loss
-
-![Page 2 -- Profit and Loss](Screenshots/page-2-profit-loss.png)
+### Kpi 2 -- Demand and Availability
+ Demand and
+Availability](Screenshots/page-1-demand-availability.png
 
 ## Notes
 
