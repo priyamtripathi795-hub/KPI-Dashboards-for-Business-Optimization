@@ -1,4 +1,4 @@
-# Insigh BI -- KPI Dashboard for Business Optimization
+# Insigh BI --KPI Dashboard for Business Optimization
 
 ## Project Overview
 
